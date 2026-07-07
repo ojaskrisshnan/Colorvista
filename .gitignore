@@ -1,0 +1,37 @@
+# ColorVista AI - Git Ignore Configurations
+
+# Node.js Backend ignores
+backend/node_modules/
+backend/uploads/
+backend/colorvista.db
+backend/colorvista.db-journal
+backend/.env
+
+# Flutter Mobile ignores
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/local_properties
+mobile/android/local.properties
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+
+# Python Machine Learning ignores
+ml/**/__pycache__/
+ml/**/*.pyc
+ml/**/.pytest_cache/
+ml/venv/
+ml/.venv/
+
+# General IDE & System ignores
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
