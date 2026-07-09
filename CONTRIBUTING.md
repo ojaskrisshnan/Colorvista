@@ -1,6 +1,6 @@
-# Contributing to Colorvista
+# Contributing to Colorvista (Branch A Version)
 
-Welcome to the project! We love contributions.
+Welcome to the team! We welcome all contributions on Branch A.
 
 Please follow these guidelines:
 1. Fork the repo.
